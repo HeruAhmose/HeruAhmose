@@ -30,7 +30,7 @@ I develop technology, research prototypes, and multidisciplinary educational exp
 
 Source: [LinkedIn Licenses & Certifications](https://www.linkedin.com/in/jonathanpeoples/details/certifications/) reviewed December 22, 2026. All 80 displayed entries were reviewed. Three exact repeated credential URLs were consolidated, yielding **77 register entries**, of which **74 have distinct non-placeholder evidence URLs**. Two mentorship badges lack a verification link; one mentorship entry has a placeholder link. Similar programs may have multiple evidence formats; the entries are not 77 separate industry certifications.
 
-**Issuer-side verification — December 22, 2026:** All **74 accessible source-linked register entries** were independently checked against the issuing platforms. The remaining three mentorship entries are unresolved.
+**Issuer-side verification — December 22, 2026:** All **74 accessible source-linked register entries** were independently checked against the issuing platforms. An original NPower-issued mentorship completion certificate was also reviewed: Jonathan Peoples completed the program as a mentee on April 27, 2025. Thus **75 of 77 register entries have supporting evidence** (74 verified directly through issuer platforms, one supported by an original issuer document). Two individual mentorship badge records remain unresolved.
 
 | Evidence platform | Confirmed | Verification method |
 | --- | ---: | --- |
@@ -38,7 +38,7 @@ Source: [LinkedIn Licenses & Certifications](https://www.linkedin.com/in/jonatha
 | Coursera | 40/40 | Verified account/completion statements, issuer-rendered certificates, or exact certificate-ID matches to verified program and course records. Two professional-certificate URLs share IDs with specialization records. |
 | LinkedIn Learning | 17/17 | Certificate of Completion pages identified Jonathan Peoples, course title and completion date. |
 | NPower / Certifier | 1/1 | Credential verification confirmed the recipient, verified issuer and unique valid credential ID. |
-| Qooper mentorship | 0/3 | Two missing links and one invalid placeholder; direct evidence needed. |
+| NPower / Qooper mentorship | 1/3 document-supported | Original program-completion certificate reviewed; platform sign-in returned an error. Two individual badges lack credential-specific issuer evidence. |
 
 **CompTIA A+ ce:** Credly confirms Jonathan Orlando Peoples, issued June 27, 2025, and expires June 27, 2028. The NPower certificate displays July 8, 2025 on the document and June 23, 2025 as the platform issue date. Both are preserved rather than conflated.
 
@@ -83,9 +83,9 @@ The register retains the LinkedIn-listed titles, issuer labels, and dates as a s
 | Credential as listed | Issuer as listed | Issue / expiration | Evidence |
 | --- | --- | --- | --- |
 | NPower Tech Fundamentals — Certificate of Achievement | NPower | Issued Jul 2025 | [Issuer-confirmed evidence](https://credsverse.com/credentials/6253bf13-2f6c-43b0-8e22-9db70457b4fd?preview=1) |
-| NPower - NPower Mentorship Program | Qooper | Issued Apr 2025 | Invalid placeholder; confirmation needed |
-| NPower Mentorship Program - Learner Badge | Qooper | Issued Apr 2025 | No credential link listed |
-| NPower Mentorship Program - Mentoring Badge | Qooper | Issued Apr 2025 | No credential link listed |
+| NPower - NPower Mentorship Program | Qooper | Issued Apr 2025 | Original NPower completion certificate reviewed — mentee, April 27, 2025; no public verification URL |
+| NPower Mentorship Program - Learner Badge | Qooper | Issued Apr 2025 | No credential link listed; individual badge unverified |
+| NPower Mentorship Program - Mentoring Badge | Qooper | Issued Apr 2025 | No credential link listed; individual badge unverified |
 
 ### Additional courses, skills certificates and badges (52)
 
