@@ -18,14 +18,16 @@ I develop technology, research prototypes, and multidisciplinary educational exp
 
 ## Selected public projects
 
-| Initiative | Work |
-| --- | --- |
-| [Queen Califia](https://github.com/HeruAhmose/QueenCalifia-CyberAI) | Cybersecurity and AI research and demonstration |
-| [TechBridge Collective](https://github.com/HeruAhmose/techbridge-collective) | Digital literacy and access; proposed community pilot |
-| [Tamerian Materials](https://github.com/HeruAhmose/tamerian-materials) | Exploratory materials science and computational research |
-| [Blue-Gold Daily](https://github.com/HeruAhmose/blue-gold-daily) | Product development and biological stewardship education |
-| [TRAI Portfolio](https://github.com/HeruAhmose/trai-portfolio) | Integrated innovation ecosystem |
-| [Peoples Portfolio](https://github.com/HeruAhmose/peoples-portfolio) | Professional portfolio and project documentation |
+Explore each public experience or inspect its source. Development stage is stated separately from the public site's availability.
+
+| Initiative | Public experience | Source | Focus |
+| --- | --- | --- | --- |
+| Queen Califia | [Command demo](https://heruahmose.github.io/QueenCalifia-CyberAI/) | [Repository](https://github.com/HeruAhmose/QueenCalifia-CyberAI) | Human-authorized cybersecurity and AI research |
+| TechBridge Collective | [Project site](https://techbridge-collective.org/) | [Repository](https://github.com/HeruAhmose/techbridge-collective) | Digital literacy and access; proposed community pilot |
+| Tamerian Materials | [Research site](https://tamerian-materials.com/) | [Repository](https://github.com/HeruAhmose/tamerian-materials) | Exploratory materials science and computational research |
+| Blue-Gold Daily | [Product-development site](https://heruahmose.github.io/blue-gold-daily/) | [Repository](https://github.com/HeruAhmose/blue-gold-daily) | Bench development and biological stewardship education |
+| TRAI Portfolio | [Living ecosystem](https://heruahmose.github.io/trai-portfolio/) | [Repository](https://github.com/HeruAhmose/trai-portfolio) | Integrated innovation ecosystem |
+| Peoples Portfolio | [Professional portfolio](https://heruahmose.github.io/peoples-portfolio/) | [Repository](https://github.com/HeruAhmose/peoples-portfolio) | Professional portfolio and project documentation |
 
 ## Complete credential register
 
